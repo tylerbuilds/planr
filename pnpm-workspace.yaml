@@ -7,14 +7,22 @@ enableGlobalVirtualStore: false
 verifyDepsBeforeRun: error
 
 overrides:
+  '@effect/platform-node-shared': 4.0.0-beta.103
+  'semver@6': 6.3.2
+  glob: 14.0.6
+  terser: 5.51.3
+  'minimatch@>=7': 11.0.13
+  vitest: 4.1.12
+  baseline-browser-mapping: 2.11.44
+  mysql2: 3.23.1
   '@opennextjs/cloudflare': 1.20.2
   adm-zip: 0.6.1
   body-parser: 2.4.0
-  'brace-expansion@1': 1.1.20
-  'brace-expansion@2': 2.1.6
-  'brace-expansion@5': 5.0.11
+  'brace-expansion@1': 1.1.21
+  'brace-expansion@2': 2.1.7
+  'brace-expansion@5': 5.0.12
   browserslist: 4.28.7
-  fast-xml-parser: 5.10.1
+  fast-xml-parser: 5.12.1
   js-yaml: 4.3.2
   nanoid: 3.3.18
   sharp: 0.35.6
@@ -28,7 +36,7 @@ overrides:
   cross-spawn: 7.1.2
   proxy-addr: 2.0.8
   '@cloudflare/workers-types': 5.20260717.1
-  postcss: 8.5.19
+  postcss: 8.5.35
 
 allowBuilds:
   esbuild: true
