@@ -7,6 +7,8 @@ enableGlobalVirtualStore: false
 verifyDepsBeforeRun: error
 
 overrides:
+  cross-spawn: 7.1.2
+  proxy-addr: 2.0.8
   '@cloudflare/workers-types': 5.20260717.1
   postcss: 8.5.19
 
